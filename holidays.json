@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-05-27T00:22:55Z",
+  "generated_at": "2026-07-19T08:05:13Z",
   "source": "data.go.kr 한국천문연구원 특일정보",
   "years": {
     "2025": [
@@ -254,6 +254,11 @@
         "substitute": false
       },
       {
+        "date": "2027-05-03",
+        "name": "대체공휴일(노동절)",
+        "substitute": true
+      },
+      {
         "date": "2027-05-05",
         "name": "어린이날",
         "substitute": false
@@ -272,6 +277,11 @@
         "date": "2027-07-17",
         "name": "제헌절",
         "substitute": false
+      },
+      {
+        "date": "2027-07-19",
+        "name": "대체공휴일(제헌절)",
+        "substitute": true
       },
       {
         "date": "2027-08-15",
@@ -329,8 +339,106 @@
         "substitute": true
       }
     ],
-    "2028": [],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "1월1일",
+        "substitute": false
+      },
+      {
+        "date": "2028-01-26",
+        "name": "설날",
+        "substitute": false
+      },
+      {
+        "date": "2028-01-27",
+        "name": "설날",
+        "substitute": false
+      },
+      {
+        "date": "2028-01-28",
+        "name": "설날",
+        "substitute": false
+      },
+      {
+        "date": "2028-03-01",
+        "name": "삼일절",
+        "substitute": false
+      },
+      {
+        "date": "2028-04-12",
+        "name": "국회의원선거일",
+        "substitute": false
+      },
+      {
+        "date": "2028-05-01",
+        "name": "노동절",
+        "substitute": false
+      },
+      {
+        "date": "2028-05-02",
+        "name": "부처님오신날",
+        "substitute": false
+      },
+      {
+        "date": "2028-05-05",
+        "name": "어린이날",
+        "substitute": false
+      },
+      {
+        "date": "2028-06-06",
+        "name": "현충일",
+        "substitute": false
+      },
+      {
+        "date": "2028-07-17",
+        "name": "제헌절",
+        "substitute": false
+      },
+      {
+        "date": "2028-08-15",
+        "name": "광복절",
+        "substitute": false
+      },
+      {
+        "date": "2028-10-02",
+        "name": "추석",
+        "substitute": false
+      },
+      {
+        "date": "2028-10-03",
+        "name": "개천절",
+        "substitute": false
+      },
+      {
+        "date": "2028-10-03",
+        "name": "추석",
+        "substitute": false
+      },
+      {
+        "date": "2028-10-04",
+        "name": "추석",
+        "substitute": false
+      },
+      {
+        "date": "2028-10-05",
+        "name": "대체공휴일(추석)",
+        "substitute": true
+      },
+      {
+        "date": "2028-10-09",
+        "name": "한글날",
+        "substitute": false
+      },
+      {
+        "date": "2028-12-25",
+        "name": "기독탄신일",
+        "substitute": false
+      }
+    ],
     "2029": [],
-    "2030": []
+    "2030": [],
+    "2031": [],
+    "2032": []
   }
 }
